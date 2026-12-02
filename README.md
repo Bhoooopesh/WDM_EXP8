@@ -82,4 +82,5 @@ else:
 <img width="638" height="315" alt="image" src="https://github.com/user-attachments/assets/1e8a69a6-a0e1-4e53-bcb9-a98d068731db" />
 
 
-### Result:Hence ,performing Web Scraping on Amazon using (beautifulsoup) Python has been done successfully.
+### Result:
+Hence ,performing Web Scraping on Amazon using (beautifulsoup) Python has been done successfully.
